@@ -1,0 +1,11 @@
+produto,categoria,quantidade,preco
+Mouse,Periféricos,10,50
+Teclado,Periféricos,5,120
+Monitor,Hardware,3,900
+Mouse,Periféricos,7,50
+Teclado,Periféricos,2,120
+Monitor,Hardware,1,900
+Notebook,Hardware,2,3000
+Headset,Periféricos,6,200
+Notebook,Hardware,1,3000
+Headset,Periféricos,3,200
